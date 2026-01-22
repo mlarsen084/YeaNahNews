@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeah Nah News | New Zealand's Hardest Hitting Content & Piss-Takes</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="YeahNahNews.com is the home of NZ battler news. Sport, Tech, Cars, Culture and the best Total Piss-Takes in the country. Built for the grind.">
+    <meta name="keywords" content="NZ News, New Zealand, Sport, Motorsport, Tech, Piss-take, Kiwi, Battler, Yeah Nah News">
+    <meta name="author" content="Yeah Nah News Editorial Team">
+    <link rel="canonical" href="https://yeahnahnews.com/" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yeahnahnews.com/">
+    <meta property="og:title" content="Yeah Nah News | NZ's High-Impact Front Page">
+    <meta property="og:description" content="Social-first news and entertainment for NZ battlers. Loud, bold, and unapologetic.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1532906626152-71329961d91c?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://yeahnahnews.com/">
+    <meta property="twitter:title" content="Yeah Nah News | NZ's High-Impact Front Page">
+    <meta property="twitter:description" content="Social-first news and entertainment for NZ battlers. Loud, bold, and unapologetic.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1532906626152-71329961d91c?auto=format&fit=crop&q=80&w=1200">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            background-color: #030303;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Deep Grunge & Noise Overlays */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                url('https://www.transparenttextures.com/patterns/pinstriped-suit.png'), 
+                url('https://www.transparenttextures.com/patterns/stardust.png'),
+                url('https://www.transparenttextures.com/patterns/brushed-alum.png');
+            opacity: 0.25;
+            pointer-events: none;
+            z-index: 1000;
+        }
+
+        /* Persistent Noise Filter */
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.08;
+            pointer-events: none;
+            z-index: 1001;
+            mix-blend-mode: overlay;
+        }
+
+        h1, h2, h3, .brand-font {
+            font-family: 'Anton', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: -0.04em;
+        }
+
+        .livery-skew {
+            transform: skewX(-8deg);
+        }
+
+        .livery-skew-reverse {
+            transform: skewX(8deg);
+        }
+
+        .text-stroke {
+            -webkit-text-stroke: 1.5px #FF4D00;
+        }
+
+        .sticker-shadow {
+            filter: drop-shadow(6px 6px 0px #FF4D00);
+        }
+
+        .grit-bg {
+            background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            background-attachment: fixed;
+        }
+
+        /* Scrollbar Styling */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #000;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FF4D00;
+            border: 3px solid #000;
+        }
+
+        /* Structured Data Script placeholder */
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsMediaOrganization",
+      "name": "Yeah Nah News",
+      "url": "https://yeahnahnews.com/",
+      "logo": "https://yeahnahnews.com/logo.png",
+      "sameAs": [
+        "https://facebook.com/yeahnahnews",
+        "https://twitter.com/yeahnahnews"
+      ]
+    }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+</head>
+<body class="grit-bg">
+    <div id="root"></div>
+</body>
+</html>
